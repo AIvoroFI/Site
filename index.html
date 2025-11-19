@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Raccoon Tycoon Club</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-color: #0ea5e9; /* Ваш голубой цвет */
+            /* Имитация волн на фоне */
+            background-image: 
+                radial-gradient(circle at 100% 150%, #0ea5e9 24%, #38bdf8 25%, #38bdf8 28%, #0ea5e9 29%, #0ea5e9 36%, #38bdf8 36%, #38bdf8 40%, transparent 40%, transparent),
+                radial-gradient(circle at 0    150%, #0ea5e9 24%, #38bdf8 25%, #38bdf8 28%, #0ea5e9 29%, #0ea5e9 36%, #38bdf8 36%, #38bdf8 40%, transparent 40%, transparent),
+                radial-gradient(circle at 50%  100%, #38bdf8 10%, #0ea5e9 11%, #0ea5e9 23%, #38bdf8 24%, #38bdf8 30%, #0ea5e9 31%, #0ea5e9 43%, #38bdf8 44%, #38bdf8 50%, #0ea5e9 51%, #0ea5e9 63%, #38bdf8 64%, #38bdf8 71%, transparent 71%, transparent);
+            background-size: 50px 50px;
+        }
+        
+        /* Шрифт заголовков */
+        h1, h2, .font-display {
+            font-family: 'Fredoka One', cursive;
+            letter-spacing: 0.5px;
+        }
+
+        /* Стеклянные карточки */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            border: 2px solid rgba(255, 255, 255, 0.5);
+        }
+
+        /* Золотая кнопка с 3D эффектом */
+        .btn-gold {
+            background: #FFD700;
+            border: 2px solid #000;
+            box-shadow: 0 4px 0 #000; /* Тень снизу */
+            transition: all 0.1s;
+        }
+        .btn-gold:active {
+            box-shadow: 0 0 0 #000;
+            transform: translateY(4px);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex justify-center bg-sky-500">
+
+    <main class="w-full max-w-[450px] min-h-screen flex flex-col relative pb-10 overflow-x-hidden">
+        
+        <nav class="flex justify-between items-center px-6 py-5 z-20">
+            <div class="text-white text-2xl font-display drop-shadow-md stroke-black">RTC</div>
+            <button class="bg-white text-black border-2 border-black px-4 py-2 rounded-xl font-bold text-sm shadow-[0_3px_0_rgba(0,0,0,1)] active:shadow-none active:translate-y-[3px] transition-all">
+                Connect Wallet
+            </button>
+        </nav>
+
+        <div class="flex flex-col items-center px-6 pt-2 z-10 text-center">
+            
+            <h1 class="text-4xl text-white uppercase leading-[0.9] mb-4 drop-shadow-[0_3px_0_rgba(0,0,0,0.3)]">
+                Raccoon<br>Tycoon<br>Club
+            </h1>
+
+            <div class="relative w-64 h-64 mb-6 animate-bounce-slow">
+                <img src="https://s3.iimg.su/s/19/gsBwbqIxeiYNBmP1bE3SFVoBgdXSMwIIyOcmMft3.png" alt="Tycoon Raccoon" class="w-full h-full object-contain drop-shadow-2xl z-10 relative">
+                
+                <div class="absolute top-10 left-10 w-44 h-44 bg-yellow-300 rounded-full blur-3xl opacity-50 -z-0"></div>
+            </div>
+
+            <p class="text-white font-bold text-lg leading-tight mb-6 px-2 drop-shadow-sm">
+                Utility-First NFTs for the <br> Modern Entrepreneur.
+            </p>
+
+            <button class="btn-gold w-full py-4 rounded-2xl text-black text-2xl font-display uppercase tracking-wide mb-8">
+                Mint Now
+            </button>
+        </div>
+
+        <div class="px-5 space-y-5 z-10">
+            
+            <div class="glass-card p-6 rounded-[32px]">
+                <div class="flex items-center gap-3 mb-3">
+                    <div class="w-12 h-12 bg-sky-100 border-2 border-sky-200 rounded-2xl flex items-center justify-center text-2xl shadow-sm">
+                        🤖
+                    </div>
+                    <div>
+                        <h2 class="text-2xl text-gray-900 leading-none">Tycoon Engine</h2>
+                        <span class="text-xs font-bold text-sky-600 uppercase tracking-wider">AI Powered</span>
+                    </div>
+                </div>
+                <p class="text-gray-600 font-semibold leading-snug">
+                    Access our <strong>AI liquidity aggregator</strong>. It analyzes pools and automates strategies to generate stable returns without manual work.
+                </p>
+            </div>
+
+            <div class="glass-card p-6 rounded-[32px]">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-12 h-12 bg-yellow-100 border-2 border-yellow-200 rounded-2xl flex items-center justify-center text-2xl shadow-sm">
+                        💰
+                    </div>
+                    <h2 class="text-2xl text-gray-900">Utility & Earn</h2>
+                </div>
+                
+                <ul class="space-y-3">
+                    <li class="flex items-center bg-white/50 p-2 rounded-xl">
+                        <span class="w-6 h-6 bg-green-500 text-white rounded-full flex items-center justify-center text-xs mr-3">✓</span>
+                        <span class="text-gray-700 font-bold text-sm">Reduced platform fees</span>
+                    </li>
+                    <li class="flex items-center bg-white/50 p-2 rounded-xl">
+                        <span class="w-6 h-6 bg-green-500 text-white rounded-full flex items-center justify-center text-xs mr-3">✓</span>
+                        <span class="text-gray-700 font-bold text-sm">Rent out NFT for income</span>
+                    </li>
+                    <li class="flex items-center bg-white/50 p-2 rounded-xl">
+                        <span class="w-6 h-6 bg-green-500 text-white rounded-full flex items-center justify-center text-xs mr-3">✓</span>
+                        <span class="text-gray-700 font-bold text-sm">Access to high-yield pools</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="bg-black border-2 border-gray-800 p-6 rounded-[32px] text-white shadow-xl">
+                <h2 class="text-2xl text-yellow-400 mb-2">Not Just Hype.</h2>
+                <p class="text-gray-400 font-medium text-sm leading-relaxed mb-4">
+                    "This isn’t a hype-driven collection. It’s a project that brings together style, practical utility, and long-term value."
+                </p>
+                <div class="flex gap-2">
+                    <a href="#" class="flex-1 bg-white/10 hover:bg-white/20 py-3 rounded-xl text-center font-bold text-sm transition">
+                        Twitter
+                    </a>
+                    <a href="#" class="flex-1 bg-[#5865F2] hover:bg-[#4752c4] py-3 rounded-xl text-center font-bold text-sm transition">
+                        Discord
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <footer class="mt-8 text-center z-10">
+            <p class="text-white/70 text-xs font-bold uppercase tracking-widest">
+                Raccoon Tycoon Club © 2025
+            </p>
+        </footer>
+
+    </main>
+</body>
+</html>
